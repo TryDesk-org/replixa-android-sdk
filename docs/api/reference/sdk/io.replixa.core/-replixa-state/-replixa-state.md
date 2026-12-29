@@ -1,0 +1,5 @@
+//[Replixa Android SDK](../../../index.md)/[io.replixa.core](../index.md)/[ReplixaState](index.md)/[ReplixaState](-replixa-state.md)
+
+# ReplixaState
+
+constructor(websiteId: String? = null, config: [WidgetConfig](../../io.replixa.core.model/-widget-config/index.md)? = null, colorScheme: [ColorScheme](../-color-scheme/index.md) = ColorScheme.WORKSPACE, connection: [ConnectionState](../-connection-state/index.md) = ConnectionState.IDLE, hasSession: Boolean = false, conversation: [WidgetConversation](../../io.replixa.core.model/-widget-conversation/index.md)? = null, messages: List&lt;[ChatMessage](../-chat-message/index.md)&gt; = emptyList(), hasOlderMessages: Boolean = false, operatorTyping: Boolean = false, operatorsOnline: Boolean = false, verified: Boolean = false, unreadCount: Int = 0, chatOpen: Boolean = false, revoked: [RevokedReason](../-revoked-reason/index.md)? = null, reconnectAtMillis: Long? = null, networkUnavailable: Boolean = false, visitor: [VisitorProfile](../-visitor-profile/index.md)? = null)

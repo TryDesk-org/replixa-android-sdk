@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: MIT. Replixa Android SDK sample app. Copyright (c) [YEAR] Replixa FZE. See LICENSE-SAMPLES. -->
+<resources>
+    <!-- A platform theme: the sample needs no AppCompat or Material library. -->
+    <style name="Theme.ReplixaSample" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

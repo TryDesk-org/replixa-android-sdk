@@ -1,0 +1,5 @@
+//[Replixa Android SDK](../../../index.md)/[io.replixa.core](../index.md)/[ReplixaClient](index.md)/[ReplixaClient](-replixa-client.md)
+
+# ReplixaClient
+
+constructor(http: [HttpTransport](../../io.replixa.core.transport/-http-transport/index.md), webSockets: [WebSocketFactory](../../io.replixa.core.transport/-web-socket-factory/index.md), tokenStore: [TokenStore](../../io.replixa.core.storage/-token-store/index.md) = InMemoryTokenStore(), store: [PersistentStore](../../io.replixa.core.storage/-persistent-store/index.md) = InMemoryPersistentStore(), environment: [ReplixaEnvironment](../-replixa-environment/index.md) = ReplixaEnvironment(), botCheck: [BotCheckRunner](../-bot-check-runner/index.md)? = null, newVisitorProof: [NewVisitorProofProvider](../-new-visitor-proof-provider/index.md)? = null, tuning: [ReplixaTuning](../-replixa-tuning/index.md) = ReplixaTuning(), dispatcher: CoroutineDispatcher = Dispatchers.Default)

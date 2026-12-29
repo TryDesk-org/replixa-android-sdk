@@ -1,0 +1,21 @@
+[versions]
+replixa = "1.0.0"
+agp = "9.5.3"
+kotlin = "2.5.0"
+compose-bom = "2026.12.00"
+androidx-activity = "1.13.1"
+android-compileSdk = "37"
+android-compileSdkMinor = "2"
+android-targetSdk = "37"
+android-minSdk = "24"
+
+[libraries]
+replixa-android = { module = "io.replixa:replixa-android", version.ref = "replixa" }
+compose-bom = { module = "androidx.compose:compose-bom", version.ref = "compose-bom" }
+compose-foundation = { module = "androidx.compose.foundation:foundation" }
+compose-ui = { module = "androidx.compose.ui:ui" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidx-activity" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

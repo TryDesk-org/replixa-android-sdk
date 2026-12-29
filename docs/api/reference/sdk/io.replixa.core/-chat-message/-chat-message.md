@@ -1,0 +1,5 @@
+//[Replixa Android SDK](../../../index.md)/[io.replixa.core](../index.md)/[ChatMessage](index.md)/[ChatMessage](-chat-message.md)
+
+# ChatMessage
+
+constructor(key: String, serverId: String?, clientMessageId: String?, direction: [MessageDirection](../../io.replixa.core.model/-message-direction/index.md), body: String, bodyFormat: [BodyFormat](../../io.replixa.core.model/-body-format/index.md), senderName: String?, senderAvatarUrl: String?, attachments: List&lt;[Attachment](../../io.replixa.core.model/-attachment/index.md)&gt;, status: [MessageStatus](../../io.replixa.core.model/-message-status/index.md), aiAssistant: Boolean, createdAt: String, isLocal: Boolean, localAttachments: List&lt;[LocalAttachment](../-local-attachment/index.md)&gt; = emptyList(), error: [SendError](../-send-error/index.md)? = null)
