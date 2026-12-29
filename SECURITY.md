@@ -34,7 +34,7 @@ License, section 7). Security fixes are released as new patch or minor versions;
 
 - Gradle can check signatures and checksums of every dependency for you with
   [dependency verification](https://docs.gradle.org/current/userguide/dependency_verification.html).
-- Download the SDK only from Maven Central or the releases of `https://github.com/TryDesk-org/replixa-android-sdk`.
+- Download the SDK only from Maven Central or the releases of `https://github.com/replixaio/replixa-android-sdk`.
 
 ## What the SDK holds
 

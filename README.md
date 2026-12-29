@@ -5,7 +5,7 @@ shared inbox. The Replixa Android SDK adds the Replixa chat to your Android app,
 with the same conversation, team and settings as your website widget.
 
 The SDK ships as one closed binary, the Android library `io.replixa:replixa-android`, published on Maven Central. The
-same release files are also attached to each [GitHub release](https://github.com/TryDesk-org/replixa-android-sdk/releases)
+same release files are also attached to each [GitHub release](https://github.com/replixaio/replixa-android-sdk/releases)
 of this repository. This repository holds the documentation and a sample app. It does not contain the SDK source code.
 
 > **Before the first release:** version 1.0.0 is not published yet. Until it is on Maven Central, the dependency
@@ -77,7 +77,7 @@ AndroidX, Compose) for you; see [NOTICES](NOTICES).
 ### Local AAR (fallback)
 
 If your build cannot reach Maven Central, download `replixa-android-1.0.0.aar` (and its `.asc` signature) from the
-[GitHub release](https://github.com/TryDesk-org/replixa-android-sdk/releases) `1.0.0`, put it in `app/libs/` and add
+[GitHub release](https://github.com/replixaio/replixa-android-sdk/releases) `1.0.0`, put it in `app/libs/` and add
 it **with the dependencies its POM declares**, because a plain AAR file carries no dependency information:
 
 ```kotlin
