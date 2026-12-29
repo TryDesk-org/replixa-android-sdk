@@ -277,10 +277,9 @@ From coroutines, collect `Replixa.events` (a hot `SharedFlow`; subscribe before 
 
 ## Screenshots
 
-Screenshots of the welcome screen, conversation, attachments, pre-chat form and offline state, in light and dark,
-will be added here (in `docs/screenshots/`) with the 1.0.0 release.
+<p align="center"><img src="docs/demo.gif" width="300" alt="Replixa chat on Android: welcome, typing, conversation and attachments"></p>
 
-Screenshots use sample data and the default accent colour; your chat uses your workspace's settings.
+The demo uses sample data and the default accent colour; your chat uses your workspace's settings.
 
 ## What is in 1.0
 
