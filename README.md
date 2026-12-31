@@ -1,5 +1,9 @@
 # Replixa Android SDK
 
+<p align="center">
+  <img src="docs/banner.webp" width="100%" alt="Replixa for Android: one inbox for every conversation">
+</p>
+
 Replixa is a customer-support platform: your team answers website chat, in-app chat and other channels from one
 shared inbox. The Replixa Android SDK adds the Replixa chat to your Android app, connected to your Replixa workspace,
 with the same conversation, team and settings as your website widget.
