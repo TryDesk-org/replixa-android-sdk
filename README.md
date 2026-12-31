@@ -50,7 +50,7 @@ Your app module's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("io.replixa:replixa-android:1.0.0")
+    implementation("io.replixa:replixa-android:1.0.1")
 }
 ```
 
@@ -58,7 +58,7 @@ Groovy DSL (`build.gradle`):
 
 ```groovy
 dependencies {
-    implementation 'io.replixa:replixa-android:1.0.0'
+    implementation 'io.replixa:replixa-android:1.0.1'
 }
 ```
 
@@ -66,7 +66,7 @@ Or with a version catalog (`gradle/libs.versions.toml`):
 
 ```toml
 [versions]
-replixa = "1.0.0"
+replixa = "1.0.1"
 
 [libraries]
 replixa-android = { module = "io.replixa:replixa-android", version.ref = "replixa" }
@@ -91,7 +91,7 @@ it **with the dependencies its POM declares**, because a plain AAR file carries 
 dependencies {
     implementation(files("libs/replixa-android-1.0.0.aar"))
 
-    // Declared by io.replixa:replixa-android:1.0.0 (use these versions or newer):
+    // Declared by io.replixa:replixa-android:1.0.1 (use these versions or newer):
     implementation(platform("androidx.compose:compose-bom:2026.12.00"))
     implementation("androidx.compose.runtime:runtime")
     implementation("androidx.compose.foundation:foundation")
