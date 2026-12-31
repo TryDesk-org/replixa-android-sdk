@@ -8,6 +8,12 @@ The SDK ships as one closed binary, the Android library `io.replixa:replixa-andr
 same release files are also attached to each [GitHub release](https://github.com/replixaio/replixa-android-sdk/releases)
 of this repository. This repository holds the documentation and a sample app. It does not contain the SDK source code.
 
+<p align="center">
+  <img src="docs/demo.webp" width="320" alt="Replixa chat on Android: welcome, typing, conversation and attachments">
+</p>
+
+<p align="center"><sub>Sample data and the default accent colour; your chat uses your workspace's settings.</sub></p>
+
 > **Before the first release:** version 1.0.0 is not published yet. Until it is on Maven Central, the dependency
 > below and the sample app cannot be resolved.
 
@@ -274,12 +280,6 @@ val subscription = Replixa.addListener { event ->
 ```
 
 From coroutines, collect `Replixa.events` (a hot `SharedFlow`; subscribe before the action you want to observe).
-
-## Screenshots
-
-<p align="center"><img src="docs/demo.gif" width="300" alt="Replixa chat on Android: welcome, typing, conversation and attachments"></p>
-
-The demo uses sample data and the default accent colour; your chat uses your workspace's settings.
 
 ## What is in 1.0
 
