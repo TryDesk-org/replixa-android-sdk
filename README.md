@@ -14,9 +14,6 @@ of this repository. This repository holds the documentation and a sample app. It
 
 <p align="center"><sub>Sample data and the default accent colour; your chat uses your workspace's settings.</sub></p>
 
-> **Before the first release:** version 1.0.0 is not published yet. Until it is on Maven Central, the dependency
-> below and the sample app cannot be resolved.
-
 ## Requirements
 
 - Android 7.0 (API level 24) or later on the device (`minSdk 24`); no core library desugaring needed
